@@ -1,1 +1,2 @@
 My git station
+ am learning to use git
