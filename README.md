@@ -1,1 +1,5 @@
-Cloud practice round 
+Nhlakanipho 
+
+I am learning cloud engineering to help develop robust architecture across senior industries 
+
+linkedin.com/in/nhlakanipho-kubheka-235594169
